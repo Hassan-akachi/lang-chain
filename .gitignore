@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Private study notes
+TECHNICAL_GUIDE.*
+
+# Created when the projects run
+venv/
+__pycache__/
+downloads/
+knowledge_base/
+original_files/

@@ -1,0 +1,26 @@
+# LangChain
+langchain-core
+langchain-text-splitters
+langchain-ollama
+langchain-google-genai
+langchain-openai
+langchain-chroma
+
+# Speech (open source, runs locally)
+faster-whisper
+av<19  # version 19 breaks faster-whisper 1.2.1
+kokoro-onnx
+soundfile
+
+# Speech (paid API, optional)
+elevenlabs
+
+# Getting and reading content
+newspaper4k
+lxml_html_clean
+yt-dlp[default]
+pypdf
+
+# App and settings
+streamlit
+python-dotenv
